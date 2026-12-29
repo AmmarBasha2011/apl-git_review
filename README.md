@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة git_review للغة APL
 
 مكتبة git_review للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `git_review`.
